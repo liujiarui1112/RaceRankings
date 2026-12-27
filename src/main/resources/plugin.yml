@@ -1,0 +1,6 @@
+name: RaceRankings
+version: '1.0.2'
+main: com.xauatcraft.racerankings.RaceRankingsPlugin
+api-version: '26.2'
+softdepend: [RaceClock]
+description: 循环展示竞速计时的三个个人最好成绩榜
