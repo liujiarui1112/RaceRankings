@@ -6,6 +6,8 @@
 
 [下载本版](https://github.com/liujiarui1112/RaceRankings/releases/tag/v1.0.2) · [全部版本](https://github.com/liujiarui1112/RaceRankings/releases) · [更新记录](CHANGELOG.md) · [SHA-256](SHA256SUMS.txt)
 
+[说明文档](docs/README.md) · [安装手册（Word）](https://github.com/liujiarui1112/RaceRankings/releases/download/v1.0.2/RaceRankings-1.0.2-guide.docx)
+
 ## 本版内容
 
 轮播三种竞速的个人最好成绩，支持紧凑字体和原版侧栏。
